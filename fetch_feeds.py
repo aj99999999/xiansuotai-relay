@@ -297,6 +297,19 @@ def fetch_article_content(link):
         return ""
 
 
+def _decode_google_news(link):
+    """Resolve a Google News RSS redirect to the publisher's original URL."""
+    try:
+        from googlenewsdecoder import gnewsdecoder
+
+        result = gnewsdecoder(link, interval=0.5, timeout=15.0)
+        if isinstance(result, dict) and result.get("success"):
+            return (result.get("decoded_url") or "").strip()
+    except Exception as exc:  # noqa: BLE001
+        print(f"decode google news failed: {type(exc).__name__}: {exc}", flush=True)
+    return ""
+
+
 def fetch_one(key, meta):
     last_err = ""
     urls = [meta["url"]]
@@ -340,20 +353,24 @@ def fetch_one(key, meta):
                         "image_url": find_image(entry, meta["site"])[:1000],
                     })
                 via = meta.get("fallback_name", "direct") if feed_url != meta["url"] else "direct"
-                # Fetch public article bodies for the newest few non-Google-News items.
+                # Fetch public article bodies for the newest few items. For Google News
+                # fallback feeds, first resolve the redirect to the publisher URL.
                 body_count = 0
-                if via == "direct":
-                    for item in items[:MAX_ARTICLE_FETCH]:
-                        if "news.google.com" in item["link"]:
-                            continue
-                        body = fetch_article_content(item["link"])
-                        if not body:
-                            time.sleep(1)
-                            body = fetch_article_content(item["link"])
-                        if body:
-                            item["content"] = body
-                            body_count += 1
-                        time.sleep(0.8)
+                for item in items[:MAX_ARTICLE_FETCH]:
+                    target = item["link"]
+                    if "news.google.com" in target:
+                        target = _decode_google_news(target)
+                    if not target or "news.google.com" in target:
+                        continue
+                    body = fetch_article_content(target)
+                    if not body:
+                        time.sleep(1)
+                        body = fetch_article_content(target)
+                    if body:
+                        item["content"] = body
+                        item["resolved_url"] = target[:1000]
+                        body_count += 1
+                    time.sleep(0.8)
                 print(f"{key}: via={via} bodies={body_count}", flush=True)
                 return {"ok": True, "items": items, "error": "", "via": via}
             except Exception as exc:
