@@ -23,6 +23,8 @@ SOURCES = {
     "guardian_world": {
         "name": "The Guardian World",
         "url": "https://www.theguardian.com/world/rss",
+        "fallback_url": "https://news.google.com/rss/search?q=site:theguardian.com/world&hl=en-US&gl=US&ceid=US:en",
+        "fallback_name": "google_news",
         "site": "https://www.theguardian.com/world",
     },
     "aljazeera": {
@@ -77,48 +79,51 @@ def find_image(entry, site):
 
 def fetch_one(key, meta):
     last_err = ""
-    for attempt in range(3):
-        try:
-            resp = requests.get(
-                meta["url"],
-                headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"},
-                timeout=25,
-            )
-            if resp.status_code != 200:
-                last_err = f"HTTP {resp.status_code}"
-                if resp.status_code in (403, 429, 500, 502, 503, 504):
-                    time.sleep(2 + attempt * 2)
-                    continue
-                break
-            parsed = feedparser.parse(resp.content)
-            entries = parsed.get("entries") or []
-            if not entries and parsed.get("bozo"):
-                last_err = f"RSS parse error: {parsed.get('bozo_exception')}"
-                continue
-            items = []
-            for entry in entries[:MAX_ITEMS]:
-                title = clean_text(entry.get("title", ""))
-                link = (entry.get("link") or "").strip()
-                if not title:
-                    continue
-                published = entry.get("published") or entry.get("updated") or ""
-                summary = clean_text(entry.get("summary") or entry.get("description") or "")
-                if not summary:
-                    content = entry.get("content") or []
-                    if isinstance(content, list) and content:
-                        summary = clean_text(content[0].get("value", ""))
-                items.append({
-                    "title": title[:300],
-                    "link": link,
-                    "summary": summary[:450],
-                    "published": published[:80],
-                    "image_url": find_image(entry, meta["site"])[:1000],
-                })
-            return {"ok": True, "items": items, "error": ""}
-        except Exception as exc:
-            last_err = f"{type(exc).__name__}: {exc}"
+    urls = [meta["url"]]
+    if meta.get("fallback_url"):
+        urls.append(meta["fallback_url"])
+    for feed_url in urls:
+        for attempt in range(3):
+            try:
+                resp = requests.get(
+                    feed_url,
+                    headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"},
+                    timeout=25,
+                )
+                if resp.status_code != 200:
+                    last_err = f"HTTP {resp.status_code} ({'fallback' if feed_url != meta['url'] else 'direct'})"
+                    break
+                parsed = feedparser.parse(resp.content)
+                entries = parsed.get("entries") or []
+                if not entries:
+                    last_err = "RSS 空内容"
+                    break
+                items = []
+                for entry in entries[:MAX_ITEMS]:
+                    title = clean_text(entry.get("title", ""))
+                    if feed_url != meta["url"]:
+                        title = re.sub(r"\s+-\s+The Guardian.*$", "", title).strip()
+                    link = (entry.get("link") or "").strip()
+                    if not title:
+                        continue
+                    published = entry.get("published") or entry.get("updated") or ""
+                    summary = clean_text(entry.get("summary") or entry.get("description") or "")
+                    if not summary:
+                        content = entry.get("content") or []
+                        if isinstance(content, list) and content:
+                            summary = clean_text(content[0].get("value", ""))
+                    items.append({
+                        "title": title[:300],
+                        "link": link,
+                        "summary": summary[:450],
+                        "published": published[:80],
+                        "image_url": find_image(entry, meta["site"])[:1000],
+                    })
+                return {"ok": True, "items": items, "error": "", "via": meta.get("fallback_name", "direct") if feed_url != meta["url"] else "direct"}
+            except Exception as exc:
+                last_err = f"{type(exc).__name__}: {exc}"
             time.sleep(2 + attempt * 2)
-    return {"ok": False, "items": [], "error": last_err[:300]}
+    return {"ok": False, "items": [], "error": last_err[:300], "via": "none"}
 
 
 def main():
