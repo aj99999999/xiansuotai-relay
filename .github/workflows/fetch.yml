@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: pip install --disable-pip-version-check feedparser==6.0.11 requests==2.32.3
+        run: pip install --disable-pip-version-check feedparser==6.0.11 requests==2.32.3 googlenewsdecoder==0.2.2
       - name: Fetch feeds
         run: python fetch_feeds.py
       - name: Commit JSON
