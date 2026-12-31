@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T02:14:50+00:00",
+  "fetched_at": "2026-12-31T02:16:48+00:00",
   "sources": {
     "bbc_world": {
       "name": "BBC World",
@@ -63,14 +63,73 @@
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
         }
       ],
-      "error": ""
+      "error": "",
+      "via": "direct"
     },
     "guardian_world": {
       "name": "The Guardian World",
       "site": "https://www.theguardian.com/world",
-      "ok": false,
-      "items": [],
-      "error": "HTTP 403"
+      "ok": true,
+      "items": [
+        {
+          "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVFdtNUU5cVNXcS1JMEs1T3I0RF9BTHFoeXp2RXhOVVlrS0lfbnFYRmlPTjhBOFhZbndKeFRlVFY5NXNLQ3dEVHNKaENuMFlVQXAtYy1LOU1PMjh0V291Nzd1WWp0LWFIcUw5NUhlUTVqYlI0bldlcmxIU2NIeFpjOFFvT2lsWUp1N2c?oc=5",
+          "summary": "Misinformation quickly circulates online in hours after US attack on Cuba The Guardian",
+          "published": "Tue, 29 Dec 2026 23:52:00 GMT",
+          "image_url": ""
+        },
+        {
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVhOTXozeERDd3F1UnVZamN4WEc2ZU9BUE9UYVJmRjJLRV9BYm9XN25Qa3k3by0xMnNlWjdhWFZYY0wzQkNhT0h6NDViT3YzXzZLUFRDMTBIVEdfVGF3MXQ2MlRmWlFCUVhiSnV1WTd0VDZiTFNrRmU5MjEzVkloWkxuazhFTnk2ZXNjWlZjeFFtNzhoMVZwOEJqMjFkNHRaVTV3SXpn?oc=5",
+          "summary": "US isolated as UN security council members condemn attack on Cuba The Guardian",
+          "published": "Tue, 29 Dec 2026 19:06:00 GMT",
+          "image_url": ""
+        },
+        {
+          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTBwaWNRQk5KaGU3VlZYaHExakFxVmRGWFY2QUw2TlhGR0p1bGlaa2c0MVdxTmU3UTh5WWROMHBYMjF2VGY1dHN3d24weW41ZXJFNW91NTdhdG52WFg2Zm9Jc3NjM2tRWVd3RHJ0OF83M2JEUTJYc3QwR3NldVFUQU5YZWN4UGlNdDc2dE4zT3JkRVN2?oc=5",
+          "summary": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola The Guardian",
+          "published": "Sun, 27 Dec 2026 16:48:00 GMT",
+          "image_url": ""
+        },
+        {
+          "title": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEFTRWgzYktYdm1DbV9PUE9BQkNDQTBlaHZrSmNkbWtydnB2TnhHNExQakhzX09rZlhHUzE2bWkwcGI5Q3BLVEtUYklfM1BuZ0ZkYW0wNDJDYVBicG1fbWxDRDFvcDllOG5wZkRVbnBKNnRkdVFxcmFSZUtNUnRXbVcxUVhQZmxRUmdSaWp1VU1ZbExTaTlEUHVwdV9YdHpjUmZsN3RWTTFDV0wyeGJHUXBScw?oc=5",
+          "summary": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters The Guardian",
+          "published": "Wed, 30 Dec 2026 23:37:00 GMT",
+          "image_url": ""
+        },
+        {
+          "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOai1KbXMtYUVkbnd2VXMtN05nSHlhYkxOS3pROUx2VVBITTduRnBvaThvb3B2TlRCcGRGcF92SG96bFRqdF9LYkp2dlBzNTRZbnZwdmU2VXoxdHNDSk5YRE95aU5ISDF0UXhpN3M3NWtiVGcxT2dna3NqSlF3Vm42ZnkxXzJGc0o4YlpPd3RzNUJWcVphVDhkZGJHT0haQQ?oc=5",
+          "summary": "Rare all-white panda in China makes ‘amazing’ survival into adulthood The Guardian",
+          "published": "Sat, 26 Dec 2026 02:30:00 GMT",
+          "image_url": ""
+        },
+        {
+          "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnlSR1F4TUg1UHdMUkFVTmRWMHlKWl95VUVlYW5oNzlHRkhPLVMyMXBRS3pXMlVlX2RXemVfaGZTV1pJNy1IZFhFbmVNcGNwWGFsVHROLXVHc3dFc2ZTWkhCNDBLSnhLaHhqeWI1WHZoeFBucEp5ZXpSTFZiNlRoNXo3TmwtcWtVSHJHOHNTSGxyNkI1QzRjd2RSNkxnWklkMnNfZm5rTWdkcmd0?oc=5",
+          "summary": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister The Guardian",
+          "published": "Thu, 24 Dec 2026 06:02:00 GMT",
+          "image_url": ""
+        },
+        {
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRWMyclZ6YVdCYnVTVllxSXpSUWsyaU8xT29ZdzY3VWs2Z1FLV2U3Y09hUXNxWTlyLWlUMFdoN082TDY0VjlYaVVsdUIwemhFQWJBOWZSZ0lERDBCbDFtSEE0T04wNE82V24zNnluMnQwOHRGckRqWXByS0g4X1RPRUhvZ3gwdUZzb3JyTXItc0hmcENXSWJkbDVBUGJCdVBOaUJrY2JUS2pNRFlzem0tVUxBUmRIX0owZENLR0t1MFIxVThlQVIyQ2s0N1E4REcxWU53?oc=5",
+          "summary": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba The Guardian",
+          "published": "Mon, 28 Dec 2026 13:51:00 GMT",
+          "image_url": ""
+        },
+        {
+          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
+          "summary": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis The Guardian",
+          "published": "Sun, 20 Dec 2026 08:00:00 GMT",
+          "image_url": ""
+        }
+      ],
+      "error": "",
+      "via": "google_news"
     },
     "aljazeera": {
       "name": "Al Jazeera",
@@ -134,7 +193,8 @@
           "image_url": ""
         }
       ],
-      "error": ""
+      "error": "",
+      "via": "direct"
     },
     "dw_world": {
       "name": "DW 德国之声",
@@ -198,7 +258,8 @@
           "image_url": ""
         }
       ],
-      "error": ""
+      "error": "",
+      "via": "direct"
     }
   }
 }
