@@ -1,0 +1,37 @@
+name: Fetch world RSS feeds
+
+on:
+  schedule:
+    # Every 6 hours (UTC 00:07, 06:07, 12:07, 18:07 = Beijing 08:07, 14:07, 20:07, 02:07)
+    - cron: "7 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-world-feeds
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install --disable-pip-version-check feedparser==6.0.11 requests==2.32.3
+      - name: Fetch feeds
+        run: python fetch_feeds.py
+      - name: Commit JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          git commit -m "Update world feeds $(date -u +%FT%TZ)"
+          git push
