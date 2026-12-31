@@ -1,0 +1,204 @@
+{
+  "fetched_at": "2026-12-31T02:14:50+00:00",
+  "sources": {
+    "bbc_world": {
+      "name": "BBC World",
+      "site": "https://www.bbc.com/news/world",
+      "ok": true,
+      "items": [
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+          "published": "Wed, 30 Dec 2026 16:12:12 GMT",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+          "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+          "published": "Wed, 30 Dec 2026 18:49:24 GMT",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+          "published": "Wed, 30 Dec 2026 16:27:31 GMT",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+          "published": "Wed, 30 Dec 2026 18:02:06 GMT",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg"
+        },
+        {
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+          "summary": "The latest attacks have drawn condemnation from countries around the world.",
+          "published": "Thu, 31 Dec 2026 01:16:09 GMT",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+          "published": "Wed, 30 Dec 2026 19:17:46 GMT",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+          "published": "Thu, 31 Dec 2026 01:34:18 GMT",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+        }
+      ],
+      "error": ""
+    },
+    "guardian_world": {
+      "name": "The Guardian World",
+      "site": "https://www.theguardian.com/world",
+      "ok": false,
+      "items": [],
+      "error": "HTTP 403"
+    },
+    "aljazeera": {
+      "name": "Al Jazeera",
+      "site": "https://www.aljazeera.com/",
+      "ok": true,
+      "items": [
+        {
+          "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+          "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+          "published": "Thu, 31 Dec 2026 01:25:51 +0000",
+          "image_url": ""
+        },
+        {
+          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+          "published": "Thu, 31 Dec 2026 00:45:45 +0000",
+          "image_url": ""
+        },
+        {
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+          "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "summary": "This is a breaking news story.",
+          "published": "Thu, 31 Dec 2026 00:40:46 +0000",
+          "image_url": ""
+        },
+        {
+          "title": "Why does Gadarif matter in Sudan’s war?",
+          "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+          "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+          "published": "Thu, 31 Dec 2026 00:06:23 +0000",
+          "image_url": ""
+        },
+        {
+          "title": "Hong Kong lights up skies with its largest-ever drone show",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+          "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+          "published": "Thu, 31 Dec 2026 00:00:45 +0000",
+          "image_url": ""
+        },
+        {
+          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+          "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+          "published": "Thu, 31 Dec 2026 00:00:00 +0000",
+          "image_url": ""
+        },
+        {
+          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+          "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+          "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+          "published": "Wed, 30 Dec 2026 23:29:19 +0000",
+          "image_url": ""
+        },
+        {
+          "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+          "link": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+          "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
+          "published": "Wed, 30 Dec 2026 22:46:57 +0000",
+          "image_url": ""
+        }
+      ],
+      "error": ""
+    },
+    "dw_world": {
+      "name": "DW 德国之声",
+      "site": "https://www.dw.com/",
+      "ok": true,
+      "items": [
+        {
+          "title": "Emirati business women hit new record in 2026 ― despite gender bias",
+          "link": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
+          "summary": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?",
+          "published": "2026-12-30T16:04:00Z",
+          "image_url": ""
+        },
+        {
+          "title": "India's astrologers losing customers to AI apps",
+          "link": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf",
+          "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
+          "published": "2026-12-30T15:14:00Z",
+          "image_url": ""
+        },
+        {
+          "title": "African states condemn US strikes on Cuba",
+          "link": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+          "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
+          "published": "2026-12-30T13:29:00Z",
+          "image_url": ""
+        },
+        {
+          "title": "Pakistan's music finds listeners beyond political borders",
+          "link": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf",
+          "summary": "India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms.",
+          "published": "2026-12-30T12:51:00Z",
+          "image_url": ""
+        },
+        {
+          "title": "How has 20 years in the EU changed Bulgaria and Romania?",
+          "link": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf",
+          "summary": "January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?",
+          "published": "2026-12-30T08:28:00Z",
+          "image_url": ""
+        },
+        {
+          "title": "By attacking Cuba, what is Trump trying to achieve?",
+          "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
+          "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
+          "published": "2026-12-29T21:04:00Z",
+          "image_url": ""
+        },
+        {
+          "title": "After sweeping victories, Serbia's Student List must now get to work",
+          "link": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-rdf",
+          "summary": "Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing.",
+          "published": "2026-12-29T20:04:00Z",
+          "image_url": ""
+        },
+        {
+          "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+          "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf",
+          "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
+          "published": "2026-12-29T17:33:00Z",
+          "image_url": ""
+        }
+      ],
+      "error": ""
+    }
+  }
+}
