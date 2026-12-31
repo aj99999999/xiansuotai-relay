@@ -1,0 +1,44 @@
+{
+  "rss_plain": {
+    "status": 403,
+    "len": 9,
+    "ctype": "text/plain; charset=utf-8",
+    "head": "Forbidden"
+  },
+  "rss_accept": {
+    "status": 403,
+    "len": 9,
+    "ctype": "text/plain; charset=utf-8",
+    "head": "Forbidden"
+  },
+  "rss_xml": {
+    "status": 403,
+    "len": 9,
+    "ctype": "text/plain; charset=utf-8",
+    "head": "Forbidden"
+  },
+  "rss_international": {
+    "status": 403,
+    "len": 9,
+    "ctype": "text/plain; charset=utf-8",
+    "head": "Forbidden"
+  },
+  "api_test_world": {
+    "status": 401,
+    "len": 31,
+    "ctype": "application/json; charset=utf-8",
+    "head": "{\n  \"message\": \"Unauthorized\"\n}"
+  },
+  "api_test_search": {
+    "status": 401,
+    "len": 31,
+    "ctype": "application/json; charset=utf-8",
+    "head": "{\n  \"message\": \"Unauthorized\"\n}"
+  },
+  "google_news": {
+    "status": 200,
+    "len": 128816,
+    "ctype": "application/xml; charset=utf-8",
+    "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><rss version=\"2.0\" xmlns:media=\"http://search.yahoo.com/mrss/\"><channel><generator>NFE/5.0</generator><ti"
+  }
+}
